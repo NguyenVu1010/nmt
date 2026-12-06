@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NMT Robotics · Nova Machine Technology</title>
+<meta name="description" content="Robotics fullstack: phần cứng, firmware, ROS 2 và ứng dụng cho một robot hiện đại. Code thật, số đo thật, giảng bằng tiếng Việt.">
+<link rel="canonical" href="https://nmt-robotics.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NMT Robotics · Nova Machine Technology">
+<meta property="og:description" content="Robotics fullstack: phần cứng, firmware, ROS 2 và ứng dụng cho một robot hiện đại. Code thật, số đo thật, giảng bằng tiếng Việt.">
+<meta property="og:url" content="https://nmt-robotics.pages.dev/">
+<meta property="og:image" content="https://nmt-robotics.pages.dev/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&family=Reddit+Mono:wght@400;600&family=Tektur:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script defer src="/assets/js/site.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="NMT Robotics, trang chủ"><img src="/assets/img/mark.svg" alt=""><span class="words"><b>NMT</b><span>ROBOTICS</span></span></a>
+  <nav><a href="/" aria-current="page">Trang chủ</a><a href="/du-an/">Dự án</a><a href="/series/">Series</a><a href="/links/">Links</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <img class="lockup" src="/assets/img/mark.svg" alt="Logo NMT">
+  <div class="eyebrow">Nova Machine Technology</div>
+  <h1>Làm robot từ đầu đến cuối.<br>Và dạy lại cách làm.</h1>
+  <p class="lead">NMT là robotics fullstack: từ phần cứng, firmware, ROS 2 đến ứng dụng. Mọi nội dung dựa trên hệ thống thật, có code công khai và số đo.</p>
+  <div class="row"><a class="btn primary" href="/series/">Xem series SLAM từ A–Z</a><a class="btn" href="/du-an/">Dự án đã làm</a></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="eyebrow">Robotics fullstack</div>
+  <h2>Bốn tầng của một robot hiện đại</h2>
+  <p class="muted">NMT làm và giảng cả bốn tầng, không chỉ một.</p>
+  <div class="grid">
+    <div class="card"><div class="n">01 · PHẦN CỨNG</div><h3>Cảm biến, động cơ, mạch</h3><p class="muted">Chọn LiDAR, IMU, driver, nguồn; Raspberry Pi 5, Jetson, STM32.</p></div>
+    <div class="card"><div class="n">02 · FIRMWARE</div><h3>Thời gian thực</h3><p class="muted">STM32 + FreeRTOS, CAN, SPI, I2C, Modbus; SLAM 2D trên vi điều khiển.</p></div>
+    <div class="card"><div class="n">03 · PHẦN MỀM ROBOT</div><h3>ROS 2, SLAM, điều khiển</h3><p class="muted">Factor graph, iSAM2, ros2_control, mô phỏng Gazebo và Isaac.</p></div>
+    <div class="card"><div class="n">04 · ỨNG DỤNG</div><h3>Robot vào việc thật</h3><p class="muted">AMR, tay máy công nghiệp, tích hợp PLC và robot hãng.</p></div>
+  </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <div class="eyebrow">Bằng chứng</div>
+  <h2>Hệ SLAM đa cảm biến, viết từ đầu</h2>
+  <div class="project">
+    <video src="/assets/video/slam.mp4" poster="/assets/img/slam-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    <div>
+      <p>LiDAR-inertial trên factor graph, thêm GNSS và odometry bánh xe. Lõi C++17 không phụ thuộc ROS, adapter ROS 2, chạy được trên Raspberry Pi 5.</p>
+      <div class="stats">
+        <div class="stat"><b>2,16 mm</b><span>ATE, mô phỏng E-01</span></div>
+        <div class="stat"><b>8,0 ms</b><span>p95 xử lý mỗi scan (máy CI)</span></div>
+      </div>
+      <p class="src">Nguồn: Graph_Slam eval/baselines.json, kịch bản E-01 mô phỏng Gazebo</p>
+      <a class="btn primary" href="/du-an/">Xem các dự án</a>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">Định hướng dịch vụ</div>
+  <h2>NMT sẽ làm gì cho bạn</h2>
+  <p class="muted">NMT đang ở giai đoạn thương hiệu cá nhân; các dịch vụ dưới đây là định hướng, nhận trao đổi qua fanpage.</p>
+  <div class="grid">
+    <div class="card"><div class="n">01</div><h3>Phát triển robot trọn gói</h3><p class="muted">Từ yêu cầu đến robot chạy được: phần cứng, firmware, ROS 2, định vị, điều khiển, kiểm thử mô phỏng.</p></div>
+    <div class="card"><div class="n">02</div><h3>Firmware, ROS 2, ứng dụng</h3><p class="muted">Theo phần việc: driver cảm biến, node ROS 2, tích hợp PLC và robot công nghiệp, tối ưu trên Pi/Jetson.</p></div>
+    <div class="card"><div class="n">03</div><h3>Khóa học robotics từ A–Z</h3><p class="muted">Học theo series video, có code thật; workshop cho trường và doanh nghiệp.</p></div>
+  </div>
+  <p style="margin-top:24px"><a class="btn primary" data-contact href="https://m.me/nmt.tech" target="_blank" rel="noopener">Nhắn fanpage NMT</a></p>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="eyebrow">Người sáng lập</div>
+  <h2>Vũ Đức Nguyện</h2>
+  <p class="muted" style="max-width:680px">Kỹ sư phần mềm robot: ROS 2, SLAM và ước lượng trạng thái, điều khiển tay máy, mô phỏng và triển khai trên robot thật. Người viết hệ SLAM và lõi điều khiển 7-DOF trong phần Dự án.</p>
+  <a class="btn" href="https://nguyenvu1010.github.io" target="_blank" rel="noopener">Portfolio cá nhân ↗</a>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 NMT · Nova Machine Technology. Thương hiệu cá nhân của Vũ Đức Nguyện, chưa phải pháp nhân.</span>
+  <span><a href="/links/">Mọi link</a> · <a href="https://github.com/NguyenVu1010" target="_blank" rel="noopener">GitHub</a></span>
+</div></footer>
+</body>
+</html>

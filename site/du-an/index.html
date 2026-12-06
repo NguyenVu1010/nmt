@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dự án · NMT Robotics</title>
+<meta name="description" content="Hệ SLAM LiDAR-IMU-GNSS trên factor graph và lõi động lực học, điều khiển 1 kHz cho tay máy 7 bậc: code công khai, số đo kèm nguồn.">
+<link rel="canonical" href="https://nmt-robotics.pages.dev/du-an/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dự án · NMT Robotics">
+<meta property="og:description" content="Hệ SLAM LiDAR-IMU-GNSS trên factor graph và lõi động lực học, điều khiển 1 kHz cho tay máy 7 bậc: code công khai, số đo kèm nguồn.">
+<meta property="og:url" content="https://nmt-robotics.pages.dev/du-an/">
+<meta property="og:image" content="https://nmt-robotics.pages.dev/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&family=Reddit+Mono:wght@400;600&family=Tektur:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script defer src="/assets/js/site.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="NMT Robotics, trang chủ"><img src="/assets/img/mark.svg" alt=""><span class="words"><b>NMT</b><span>ROBOTICS</span></span></a>
+  <nav><a href="/">Trang chủ</a><a href="/du-an/" aria-current="page">Dự án</a><a href="/series/">Series</a><a href="/links/">Links</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Dự án</div>
+  <h1>Code thật, số đo thật</h1>
+  <p class="lead">Hai hệ thống viết từ đầu bằng C++17, có test tự động và CI. Mỗi số đo ghi kèm điều kiện và nguồn.</p>
+</div></section>
+<section class="dark"><div class="wrap">
+  <div class="project">
+    <video src="/assets/video/slam.mp4" poster="/assets/img/slam-poster.jpg" controls muted loop playsinline preload="metadata"></video>
+    <div>
+      <div class="eyebrow">SLAM · định vị và lập bản đồ</div>
+      <h2>SLAM LiDAR–IMU–GNSS trên factor graph</h2>
+      <p>Khớp scan với map bằng point-to-plane và Gauss-Newton, tiền tích phân IMU, cổng χ² cho GNSS, loop closure, tối ưu tăng dần iSAM2. Replay tất định bit-for-bit để kiểm thử hồi quy.</p>
+      <div class="stats">
+        <div class="stat"><b>2,16 mm</b><span>ATE, mô phỏng E-01</span></div>
+        <div class="stat"><b>8,0 ms</b><span>p95 mỗi scan (máy CI)</span></div>
+        <div class="stat"><b>4</b><span>cảm biến: LiDAR, IMU, GNSS, bánh xe</span></div>
+        <div class="stat"><b>&gt; 20 %</b><span>ATE xấu đi là CI chặn</span></div>
+      </div>
+      <div class="chips"><span>C++17</span><span>GTSAM iSAM2</span><span>ROS 2 Jazzy</span><span>Gazebo Harmonic</span><span>Docker</span></div>
+      <p class="src" style="margin-top:12px">Nguồn: Graph_Slam eval/baselines.json, kịch bản E-01 mô phỏng Gazebo</p>
+      <div class="row"><a class="btn primary" href="https://github.com/NguyenVu1010/Graph_Slam" target="_blank" rel="noopener">Code trên GitHub ↗</a><a class="btn" style="background:transparent;color:#fff;border-color:#fff" href="/series/#slam-a-z">Series giảng hệ này</a></div>
+    </div>
+  </div>
+  <div class="project">
+    <video src="/assets/video/arm.mp4" poster="/assets/img/arm-poster.jpg" controls muted loop playsinline preload="metadata"></video>
+    <div>
+      <div class="eyebrow">Điều khiển · tay máy</div>
+      <h2>Động lực học và điều khiển tay máy 7-DOF</h2>
+      <p>Lõi động lực học tự viết (FK, Jacobian, RNEA, CRBA) và bộ điều khiển computed-torque 1 kHz đọc mô hình từ URDF. Chạy trong Gazebo qua ros2_control; lớp "không hoàn hảo" (nhiễu encoder, trễ, ma sát, sai lệch mô hình) để đánh giá sim-to-real.</p>
+      <div class="stats">
+        <div class="stat"><b>0,06 mm</b><span>sai số đầu tay, có nhiễu và ma sát</span></div>
+        <div class="stat"><b>1 kHz</b><span>vòng điều khiển</span></div>
+        <div class="stat"><b>5,3 µs</b><span>p95 mỗi bước (desktop)</span></div>
+        <div class="stat"><b>100 %</b><span>đạt, Monte Carlo 50 seed</span></div>
+      </div>
+      <div class="chips"><span>C++17</span><span>RNEA / CRBA</span><span>ros2_control</span><span>Gazebo Harmonic</span></div>
+      <p class="src" style="margin-top:12px">Nguồn: portfolio nguyenvu1010.github.io</p>
+      <a class="btn primary" href="https://github.com/NguyenVu1010/Dynamics_Modeling_and_Control_of_7DOF_Robotic-Arm" target="_blank" rel="noopener">Code trên GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 NMT · Nova Machine Technology. Thương hiệu cá nhân của Vũ Đức Nguyện, chưa phải pháp nhân.</span>
+  <span><a href="/links/">Mọi link</a> · <a href="https://github.com/NguyenVu1010" target="_blank" rel="noopener">GitHub</a></span>
+</div></footer>
+</body>
+</html>
