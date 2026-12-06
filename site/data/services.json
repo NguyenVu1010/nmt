@@ -1,0 +1,17 @@
+{
+  "_doc": "Dòng dịch vụ. status: dinh-huong (chưa nhận chính thức) | dang-nhan.",
+  "services": [
+    {"id": "tron-goi", "n": "01", "title": "Phát triển robot trọn gói", "status": "dinh-huong",
+     "summary": "Từ yêu cầu đến robot chạy được, một đầu mối cho cả bốn tầng.",
+     "for": "Startup và doanh nghiệp cần một robot riêng (robot tự hành, tay máy, thiết bị tự động) mà chưa có đội robotics.",
+     "deliverables": ["Kiến trúc hệ thống và lựa chọn phần cứng", "Firmware và phần mềm ROS 2", "Định vị, điều khiển, an toàn", "Mô phỏng và kiểm thử tự động", "Tài liệu và đào tạo vận hành"]},
+    {"id": "theo-phan-viec", "n": "02", "title": "Firmware, ROS 2, tích hợp", "status": "dinh-huong",
+     "summary": "Nhận từng phần việc trong dự án robot đang có.",
+     "for": "Đội kỹ thuật cần thêm người cho một phần cụ thể, có phạm vi và nghiệm thu rõ.",
+     "deliverables": ["Driver cảm biến và động cơ, firmware thời gian thực", "Node và gói ROS 2, ros2_control", "Định vị và lập bản đồ cho robot tự hành", "Kết nối PLC, robot công nghiệp, hệ thống nhà máy", "Tối ưu hiệu năng trên Raspberry Pi, Jetson"]},
+    {"id": "dao-tao", "n": "03", "title": "Đào tạo robotics", "status": "dinh-huong",
+     "summary": "Học robotics theo lộ trình, trên hệ thống thật.",
+     "for": "Sinh viên, kỹ sư mới vào nghề, trường và trung tâm đào tạo, doanh nghiệp đào tạo nội bộ.",
+     "deliverables": ["Series video miễn phí trên YouTube và TikTok", "Khóa học có bài thực hành và code mẫu", "Workshop cho trường và doanh nghiệp", "Rà soát kiến trúc, tư vấn chọn công nghệ"]}
+  ]
+}

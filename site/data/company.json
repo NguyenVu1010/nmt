@@ -1,0 +1,33 @@
+{
+  "_doc": "Thông tin NMT. Khi đăng ký kinh doanh: điền legal và đặt registered = true; chân trang, Giới thiệu, Liên hệ tự đổi theo.",
+  "short": "NMT",
+  "name": "Nova Machine Technology",
+  "lockup": "NMT Robotics",
+  "tagline": "Giải pháp robot fullstack: phần cứng, firmware, phần mềm robot và ứng dụng.",
+  "mission": "Làm robot từ đầu đến cuối, và dạy lại cách làm đó bằng tiếng Việt, dựa trên hệ thống thật chứ không phải slide.",
+  "registered": false,
+  "legal": {"name": "", "taxId": "", "address": "", "representative": ""},
+  "unregisteredShort": "Thương hiệu cá nhân của Vũ Đức Nguyện, chưa phải pháp nhân.",
+  "unregisteredNote": "NMT (Nova Machine Technology) hiện là thương hiệu cá nhân của Vũ Đức Nguyện, chưa phải pháp nhân. Dịch vụ là định hướng; nhận trao đổi qua fanpage.",
+  "contact": {"messenger": "https://m.me/61586561933402", "messengerLabel": "Nhắn fanpage NMT", "email": "", "phone": "", "responseTime": "Thường trả lời trong 1–2 ngày làm việc."},
+  "domains": [
+    {"id": "phan-cung", "n": "01", "name": "Phần cứng", "title": "Cảm biến, động cơ, mạch", "text": "Chọn và tích hợp LiDAR, IMU, driver động cơ, nguồn; máy tính nhúng Raspberry Pi 5, Jetson, vi điều khiển STM32."},
+    {"id": "firmware", "n": "02", "name": "Firmware", "title": "Thời gian thực", "text": "Vi điều khiển và RTOS, vòng điều khiển có kiểm chứng timing, giao thức công nghiệp CAN, SPI, I2C, Modbus."},
+    {"id": "phan-mem", "n": "03", "name": "Phần mềm robot", "title": "ROS 2, định vị, điều khiển", "text": "Định vị và lập bản đồ, điều khiển chuyển động, ros2_control, mô phỏng Gazebo và Isaac, kiểm thử tự động."},
+    {"id": "ung-dung", "n": "04", "name": "Ứng dụng", "title": "Robot vào việc thật", "text": "Robot tự hành, tay máy, kết nối PLC và robot công nghiệp, giám sát và vận hành."}
+  ],
+  "values": [
+    {"title": "Code thật, số đo thật", "text": "Năng lực nào cũng có dự án chạy được, code công khai và số đo kèm điều kiện đo."},
+    {"title": "Đủ cả bốn tầng", "text": "Từ mạch điện, firmware đến phần mềm và ứng dụng, nên các tầng khớp với nhau ngay từ thiết kế."},
+    {"title": "Minh bạch", "text": "Nói rõ cái đã làm, cái đang định hướng và giới hạn của từng giải pháp."}
+  ],
+  "process": [
+    {"title": "Trao đổi", "text": "Bài toán, môi trường vận hành, ràng buộc và ngân sách."},
+    {"title": "Đề xuất", "text": "Kiến trúc, phần cứng, các mốc bàn giao và cách nghiệm thu bằng số đo."},
+    {"title": "Thực hiện", "text": "Làm theo mốc: mô phỏng trước, robot thật sau; mỗi mốc có demo và số đo."},
+    {"title": "Bàn giao", "text": "Code, tài liệu, hướng dẫn vận hành và hỗ trợ sau bàn giao."}
+  ],
+  "team": [
+    {"name": "Vũ Đức Nguyện", "role": "Người sáng lập · kỹ sư phần mềm robot", "text": "ROS 2, SLAM và ước lượng trạng thái, điều khiển tay máy, mô phỏng và triển khai trên robot thật. Kỹ sư Cơ điện tử, Đại học Bách khoa Hà Nội.", "url": "https://nguyenvu1010.github.io", "urlLabel": "Portfolio"}
+  ]
+}

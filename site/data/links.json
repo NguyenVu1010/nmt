@@ -1,0 +1,33 @@
+{
+  "_doc": "Mạng xã hội và kênh. id dùng cho biểu tượng: tiktok, youtube, facebook, github.",
+  "links": [
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "note": "Video ngắn mỗi tuần",
+      "handle": "@nmtrobotics",
+      "url": "https://www.tiktok.com/@nmtrobotics"
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "note": "Bản đầy đủ, giảng chi tiết",
+      "handle": "@nmtrobotics",
+      "url": "https://www.youtube.com/@nmtrobotics"
+    },
+    {
+      "id": "facebook",
+      "label": "Fanpage Facebook",
+      "note": "Cộng đồng, hỏi đáp, liên hệ",
+      "handle": "NMT Robotics",
+      "url": "https://www.facebook.com/profile.php?id=61586561933402"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "note": "Code thật của các dự án",
+      "handle": "NguyenVu1010",
+      "url": "https://github.com/NguyenVu1010"
+    }
+  ]
+}

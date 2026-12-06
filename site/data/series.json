@@ -1,0 +1,144 @@
+{
+  "_doc": "Series và tập. Tập có url (YouTube) hoặc short (bản ngắn) là đã ra; tập mới nhất có url lên nút 'Tập mới nhất' ở /links/.",
+  "series": [
+    {
+      "id": "slam-a-z",
+      "title": "SLAM từ A–Z",
+      "level": "Chuyên sâu",
+      "summary": "Từ bài toán SLAM tổng quát, mổ xẻ một hệ graph SLAM thật chạy trên Raspberry Pi 5, rồi mở ra các phương pháp SLAM nổi tiếng.",
+      "parts": [
+        {
+          "title": "Phần 1 · SLAM tổng quát",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "SLAM thực ra là bài toán gì",
+              "status": "soon"
+            },
+            {
+              "n": 2,
+              "title": "Cây phương pháp SLAM",
+              "status": "soon"
+            },
+            {
+              "n": 3,
+              "title": "Lọc hay tối ưu",
+              "status": "soon"
+            }
+          ]
+        },
+        {
+          "title": "Phần 2 · Graph SLAM qua một hệ thật",
+          "episodes": [
+            {
+              "n": 4,
+              "title": "Từ một điểm đến một pose",
+              "status": "soon"
+            },
+            {
+              "n": 5,
+              "title": "Robot chạy trong lúc quét",
+              "status": "soon"
+            },
+            {
+              "n": 6,
+              "title": "Khớp scan với map",
+              "status": "soon"
+            },
+            {
+              "n": 7,
+              "title": "Hành lang dài làm SLAM \"mù\"",
+              "status": "soon"
+            },
+            {
+              "n": 8,
+              "title": "IMU 200 Hz",
+              "status": "soon"
+            },
+            {
+              "n": 9,
+              "title": "GNSS: tin hay không tin",
+              "status": "soon"
+            },
+            {
+              "n": 10,
+              "title": "Keyframe và factor graph",
+              "status": "soon"
+            },
+            {
+              "n": 11,
+              "title": "iSAM2",
+              "status": "soon"
+            },
+            {
+              "n": 12,
+              "title": "Loop closure",
+              "status": "soon"
+            },
+            {
+              "n": 13,
+              "title": "Đầu ra và đo đạc",
+              "status": "soon"
+            }
+          ]
+        },
+        {
+          "title": "Phần 3 · Các loại SLAM khác",
+          "note": "Mở dần: EKF-SLAM, FastSLAM, Cartographer, LOAM, FAST-LIO2, LIO-SAM, ORB-SLAM3, VINS, Gaussian Splatting SLAM…",
+          "episodes": []
+        }
+      ]
+    },
+    {
+      "id": "bai-hoc-slam",
+      "title": "Bài học SLAM",
+      "level": "Kỹ sư",
+      "summary": "Lỗi thật đã gặp khi xây hệ SLAM: triệu chứng, nguyên nhân, cách sửa và quy tắc mang về.",
+      "parts": [
+        {
+          "title": "",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Cổng loại bỏ không lối thoát khoá GNSS vĩnh viễn",
+              "status": "soon"
+            },
+            {
+              "n": 2,
+              "title": "Căn khung một lần rồi đóng băng thành bias",
+              "status": "soon"
+            },
+            {
+              "n": 3,
+              "title": "Covariance quá tự tin cho tới khi đo",
+              "status": "soon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "robotics-co-ban",
+      "title": "Robotics cơ bản",
+      "level": "Nhập môn",
+      "summary": "Các khái niệm nền tảng của robot, giải thích bằng hình trong một phút.",
+      "parts": [
+        {
+          "title": "",
+          "episodes": [
+            {
+              "n": 3,
+              "title": "Modbus RTU",
+              "status": "soon"
+            },
+            {
+              "n": 4,
+              "title": "SLAM",
+              "status": "soon"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "_doc": "Dự án. Mỗi mục sinh một thẻ ở /du-an/ và một trang /du-an/<slug>/. domains: id trong company.json. Số đo phải có source.",
+  "projects": [
+    {"slug": "slam-da-cam-bien", "featured": true, "domains": ["phan-mem", "phan-cung"],
+     "kind": "Định vị và lập bản đồ", "title": "SLAM LiDAR–IMU–GNSS trên factor graph",
+     "summary": "Hệ định vị và lập bản đồ đa cảm biến viết từ đầu, chạy được trên Raspberry Pi 5.",
+     "problem": "Robot tự hành cần biết mình đang ở đâu và môi trường quanh nó ra sao, ổn định cả ở hành lang dài, khi GNSS chập chờn và khi quay lại chỗ cũ.",
+     "approach": ["Khớp scan với bản đồ bằng point-to-plane và Gauss-Newton, có phát hiện suy biến", "Tiền tích phân IMU, cổng χ² cho GNSS, odometry bánh xe", "Factor graph tối ưu tăng dần bằng iSAM2, loop closure", "Lõi C++17 không phụ thuộc ROS, adapter ROS 2; replay tất định để kiểm thử hồi quy"],
+     "stats": [{"v": "2,16 mm", "l": "ATE, mô phỏng E-01"}, {"v": "8,0 ms", "l": "p95 xử lý mỗi scan (máy CI)"}, {"v": "4", "l": "cảm biến: LiDAR, IMU, GNSS, bánh xe"}, {"v": "> 20 %", "l": "ATE xấu đi là CI chặn"}],
+     "source": "Graph_Slam eval/baselines.json, kịch bản E-01 mô phỏng Gazebo",
+     "stack": ["C++17", "GTSAM iSAM2", "ROS 2 Jazzy", "Gazebo Harmonic", "Docker"],
+     "video": "/assets/video/slam.mp4", "poster": "/assets/img/slam-poster.jpg",
+     "repo": "https://github.com/NguyenVu1010/Graph_Slam", "series": "slam-a-z"},
+    {"slug": "tay-may-7-dof", "featured": true, "domains": ["phan-mem", "ung-dung"],
+     "kind": "Điều khiển tay máy", "title": "Động lực học và điều khiển tay máy 7-DOF",
+     "summary": "Lõi động lực học tự viết và bộ điều khiển computed-torque 1 kHz, đánh giá sim-to-real.",
+     "problem": "Tay máy nhiều bậc tự do cần bám quỹ đạo chính xác dù có nhiễu encoder, trễ, ma sát và mô hình không khớp thực tế.",
+     "approach": ["Động lực học tự viết: FK, Jacobian, RNEA, CRBA, đọc mô hình từ URDF", "Điều khiển computed-torque 1 kHz", "Chạy trong Gazebo qua ros2_control", "Lớp \"không hoàn hảo\" (nhiễu, trễ, ma sát, sai lệch mô hình) và Monte Carlo để đánh giá sim-to-real"],
+     "stats": [{"v": "0,06 mm", "l": "sai số đầu tay, có nhiễu và ma sát"}, {"v": "1 kHz", "l": "vòng điều khiển"}, {"v": "5,3 µs", "l": "p95 mỗi bước (desktop)"}, {"v": "100 %", "l": "đạt, Monte Carlo 50 seed"}],
+     "source": "portfolio nguyenvu1010.github.io",
+     "stack": ["C++17", "RNEA / CRBA", "ros2_control", "Gazebo Harmonic"],
+     "video": "/assets/video/arm.mp4", "poster": "/assets/img/arm-poster.jpg",
+     "repo": "https://github.com/NguyenVu1010/Dynamics_Modeling_and_Control_of_7DOF_Robotic-Arm"},
+    {"slug": "dong-co-dc-stm32", "featured": true, "domains": ["firmware", "phan-cung"],
+     "kind": "Firmware thời gian thực", "title": "Điều khiển động cơ DC thời gian thực trên STM32",
+     "summary": "Vòng điều khiển tốc độ trên vi điều khiển, timing kiểm chứng bằng oscilloscope.",
+     "problem": "Bộ điều khiển động cơ cần chạy đúng chu kỳ, đọc encoder và xuất PWM ổn định, không bị trễ bởi các tác vụ khác.",
+     "approach": ["FreeRTOS chia tác vụ theo ưu tiên", "PWM và đọc encoder bằng timer phần cứng", "Bộ điều khiển PID", "Đo timing thực tế bằng oscilloscope"],
+     "stats": [], "source": "",
+     "stack": ["STM32", "FreeRTOS", "PWM", "Encoder", "PID"],
+     "video": "", "poster": "", "repo": ""}
+  ]
+}

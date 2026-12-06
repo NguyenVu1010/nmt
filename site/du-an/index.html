@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dự án · NMT Robotics</title>
-<meta name="description" content="Hệ SLAM LiDAR-IMU-GNSS trên factor graph và lõi động lực học, điều khiển 1 kHz cho tay máy 7 bậc: code công khai, số đo kèm nguồn.">
+<meta name="description" content="Dự án robot của NMT: định vị và lập bản đồ, điều khiển tay máy, firmware thời gian thực. Code công khai, số đo kèm nguồn.">
 <link rel="canonical" href="https://nmt-robotics.pages.dev/du-an/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="NMT Robotics">
 <meta property="og:title" content="Dự án · NMT Robotics">
-<meta property="og:description" content="Hệ SLAM LiDAR-IMU-GNSS trên factor graph và lõi động lực học, điều khiển 1 kHz cho tay máy 7 bậc: code công khai, số đo kèm nguồn.">
+<meta property="og:description" content="Dự án robot của NMT: định vị và lập bản đồ, điều khiển tay máy, firmware thời gian thực. Code công khai, số đo kèm nguồn.">
 <meta property="og:url" content="https://nmt-robotics.pages.dev/du-an/">
 <meta property="og:image" content="https://nmt-robotics.pages.dev/assets/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,56 +25,46 @@
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="/" aria-label="NMT Robotics, trang chủ"><img src="/assets/img/mark.svg" alt=""><span class="words"><b>NMT</b><span>ROBOTICS</span></span></a>
-  <nav><a href="/">Trang chủ</a><a href="/du-an/" aria-current="page">Dự án</a><a href="/series/">Series</a><a href="/links/">Links</a></nav>
-  <div class="social"><a href="https://www.tiktok.com/@nmtrobotics" target="_blank" rel="noopener" aria-label="TikTok @nmtrobotics" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h3a4 4 0 0 0 4 4v3a7 7 0 0 1-4-1.3V15a6 6 0 1 1-6-6v3.2A2.8 2.8 0 1 0 14 15z"/></svg></a><a href="https://www.youtube.com/@nmtrobotics" target="_blank" rel="noopener" aria-label="YouTube @nmtrobotics" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5A3.5 3.5 0 0 1 6.5 4h11A3.5 3.5 0 0 1 21 7.5v9a3.5 3.5 0 0 1-3.5 3.5h-11A3.5 3.5 0 0 1 3 16.5zM10 8.5v7l6-3.5z"/></svg></a><a href="https://www.facebook.com/profile.php?id=61586561933402" target="_blank" rel="noopener" aria-label="Fanpage Facebook NMT Robotics" title="Fanpage Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C7 3 3 6.6 3 11.1c0 2.5 1.2 4.7 3.2 6.2V21l3-1.7c.9.3 1.8.4 2.8.4 5 0 9-3.6 9-8.1S17 3 12 3zm1 10.6-2.3-2.4-4.4 2.4 4.9-5.2 2.3 2.4 4.4-2.4z"/></svg></a></div>
+  <nav><a href="/dich-vu/">Dịch vụ</a><a href="/du-an/" aria-current=page>Dự án</a><a href="/kien-thuc/">Kiến thức</a><a href="/gioi-thieu/">Giới thiệu</a><a href="/lien-he/">Liên hệ</a></nav>
+  <div class="social"><a href="https://www.tiktok.com/@nmtrobotics" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h3a4 4 0 0 0 4 4v3a7 7 0 0 1-4-1.3V15a6 6 0 1 1-6-6v3.2A2.8 2.8 0 1 0 14 15z"/></svg></a><a href="https://www.youtube.com/@nmtrobotics" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5A3.5 3.5 0 0 1 6.5 4h11A3.5 3.5 0 0 1 21 7.5v9a3.5 3.5 0 0 1-3.5 3.5h-11A3.5 3.5 0 0 1 3 16.5zM10 8.5v7l6-3.5z"/></svg></a><a href="https://www.facebook.com/profile.php?id=61586561933402" target="_blank" rel="noopener" aria-label="Fanpage Facebook" title="Fanpage Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C7 3 3 6.6 3 11.1c0 2.5 1.2 4.7 3.2 6.2V21l3-1.7c.9.3 1.8.4 2.8.4 5 0 9-3.6 9-8.1S17 3 12 3zm1 10.6-2.3-2.4-4.4 2.4 4.9-5.2 2.3 2.4 4.4-2.4z"/></svg></a></div>
 </div></header>
-
 <main>
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Dự án</div>
   <h1>Code thật, số đo thật</h1>
-  <p class="lead">Hai hệ thống viết từ đầu bằng C++17, có test tự động và CI. Mỗi số đo ghi kèm điều kiện và nguồn.</p>
+  <p class="lead">Mỗi dự án ghi rõ bài toán, cách làm, số đo kèm điều kiện và nguồn. Lọc theo lĩnh vực.</p>
+  
 </div></section>
-<section class="dark"><div class="wrap">
-  <div class="project">
-    <video src="/assets/video/slam.mp4" poster="/assets/img/slam-poster.jpg" controls muted loop playsinline preload="metadata"></video>
-    <div>
-      <div class="eyebrow">SLAM · định vị và lập bản đồ</div>
-      <h2>SLAM LiDAR–IMU–GNSS trên factor graph</h2>
-      <p>Khớp scan với map bằng point-to-plane và Gauss-Newton, tiền tích phân IMU, cổng χ² cho GNSS, loop closure, tối ưu tăng dần iSAM2. Replay tất định bit-for-bit để kiểm thử hồi quy.</p>
-      <div class="stats">
-        <div class="stat"><b>2,16 mm</b><span>ATE, mô phỏng E-01</span></div>
-        <div class="stat"><b>8,0 ms</b><span>p95 mỗi scan (máy CI)</span></div>
-        <div class="stat"><b>4</b><span>cảm biến: LiDAR, IMU, GNSS, bánh xe</span></div>
-        <div class="stat"><b>&gt; 20 %</b><span>ATE xấu đi là CI chặn</span></div>
-      </div>
-      <div class="chips"><span>C++17</span><span>GTSAM iSAM2</span><span>ROS 2 Jazzy</span><span>Gazebo Harmonic</span><span>Docker</span></div>
-      <p class="src" style="margin-top:12px">Nguồn: Graph_Slam eval/baselines.json, kịch bản E-01 mô phỏng Gazebo</p>
-      <div class="row"><a class="btn primary" href="https://github.com/NguyenVu1010/Graph_Slam" target="_blank" rel="noopener">Code trên GitHub ↗</a><a class="btn" style="background:transparent;color:#fff;border-color:#fff" href="/series/#slam-a-z">Series giảng hệ này</a></div>
-    </div>
-  </div>
-  <div class="project">
-    <video src="/assets/video/arm.mp4" poster="/assets/img/arm-poster.jpg" controls muted loop playsinline preload="metadata"></video>
-    <div>
-      <div class="eyebrow">Điều khiển · tay máy</div>
-      <h2>Động lực học và điều khiển tay máy 7-DOF</h2>
-      <p>Lõi động lực học tự viết (FK, Jacobian, RNEA, CRBA) và bộ điều khiển computed-torque 1 kHz đọc mô hình từ URDF. Chạy trong Gazebo qua ros2_control; lớp "không hoàn hảo" (nhiễu encoder, trễ, ma sát, sai lệch mô hình) để đánh giá sim-to-real.</p>
-      <div class="stats">
-        <div class="stat"><b>0,06 mm</b><span>sai số đầu tay, có nhiễu và ma sát</span></div>
-        <div class="stat"><b>1 kHz</b><span>vòng điều khiển</span></div>
-        <div class="stat"><b>5,3 µs</b><span>p95 mỗi bước (desktop)</span></div>
-        <div class="stat"><b>100 %</b><span>đạt, Monte Carlo 50 seed</span></div>
-      </div>
-      <div class="chips"><span>C++17</span><span>RNEA / CRBA</span><span>ros2_control</span><span>Gazebo Harmonic</span></div>
-      <p class="src" style="margin-top:12px">Nguồn: portfolio nguyenvu1010.github.io</p>
-      <a class="btn primary" href="https://github.com/NguyenVu1010/Dynamics_Modeling_and_Control_of_7DOF_Robotic-Arm" target="_blank" rel="noopener">Code trên GitHub ↗</a>
-    </div>
-  </div>
+<section class="alt"><div class="wrap">
+  <div class="filters" role="group" aria-label="Lọc theo lĩnh vực"><button class="on" data-filter="all">Tất cả</button><button data-filter="phan-cung" id="phan-cung">Phần cứng</button><button data-filter="firmware" id="firmware">Firmware</button><button data-filter="phan-mem" id="phan-mem">Phần mềm robot</button><button data-filter="ung-dung" id="ung-dung">Ứng dụng</button></div>
+  <div class="pgrid" data-projects><a class="pcard" href="/du-an/slam-da-cam-bien/" data-domains="phan-mem phan-cung">
+  <div class="media"><img src="/assets/img/slam-poster.jpg" alt="" loading="lazy"></div>
+  <div class="body"><div class="kind">Định vị và lập bản đồ</div><h3>SLAM LiDAR–IMU–GNSS trên factor graph</h3><p class="muted">Hệ định vị và lập bản đồ đa cảm biến viết từ đầu, chạy được trên Raspberry Pi 5.</p><div class="dtags"><span>Phần mềm robot</span><span>Phần cứng</span></div></div>
+</a><a class="pcard" href="/du-an/tay-may-7-dof/" data-domains="phan-mem ung-dung">
+  <div class="media"><img src="/assets/img/arm-poster.jpg" alt="" loading="lazy"></div>
+  <div class="body"><div class="kind">Điều khiển tay máy</div><h3>Động lực học và điều khiển tay máy 7-DOF</h3><p class="muted">Lõi động lực học tự viết và bộ điều khiển computed-torque 1 kHz, đánh giá sim-to-real.</p><div class="dtags"><span>Phần mềm robot</span><span>Ứng dụng</span></div></div>
+</a><a class="pcard" href="/du-an/dong-co-dc-stm32/" data-domains="firmware phan-cung">
+  <div class="media"><div class="ph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v2H6a1 1 0 0 0-1 1v2H3v2h2v4H3v2h2v2a1 1 0 0 0 1 1h2v2h2v-2h4v2h2v-2h2a1 1 0 0 0 1-1v-2h2v-2h-2v-4h2V8h-2V6a1 1 0 0 0-1-1h-2V3h-2v2h-4V3zm1 6h6v6H9z"/></svg><span>Firmware thời gian thực</span></div></div>
+  <div class="body"><div class="kind">Firmware thời gian thực</div><h3>Điều khiển động cơ DC thời gian thực trên STM32</h3><p class="muted">Vòng điều khiển tốc độ trên vi điều khiển, timing kiểm chứng bằng oscilloscope.</p><div class="dtags"><span>Firmware</span><span>Phần cứng</span></div></div>
+</a></div>
+</div></section>
+<section class="dark cta"><div class="wrap">
+  <h2>Cần một hệ tương tự?</h2>
+  <p class="muted">Các dự án trên là nền để NMT làm hệ cho bài toán của bạn.</p>
+  <div class="row"><a class="btn primary" href="https://m.me/61586561933402" target="_blank" rel="noopener">Nhắn fanpage NMT</a><a class="btn ghost" href="/lien-he/">Cách làm việc với NMT</a></div>
 </div></section>
 </main>
 <footer><div class="wrap">
-  <span>© 2026 NMT · Nova Machine Technology. Thương hiệu cá nhân của Vũ Đức Nguyện, chưa phải pháp nhân.</span>
-  <span><a href="/links/">Mọi link</a> · <a href="https://github.com/NguyenVu1010" target="_blank" rel="noopener">GitHub</a></span>
+  <div class="fgrid">
+    <div><a class="brand" href="/"><img src="/assets/img/mark.svg" alt=""><span class="words"><b>NMT</b><span>ROBOTICS</span></span></a>
+      <p class="muted" style="margin-top:12px">Giải pháp robot fullstack: phần cứng, firmware, phần mềm robot và ứng dụng.</p></div>
+    <div><h4>NMT</h4><a href="/dich-vu/">Dịch vụ</a><a href="/du-an/">Dự án</a><a href="/kien-thuc/">Kiến thức</a><a href="/gioi-thieu/">Giới thiệu</a><a href="/lien-he/">Liên hệ</a><a href="/links/">Mọi link</a></div>
+    <div><h4>Kênh</h4><a href="https://www.tiktok.com/@nmtrobotics" target="_blank" rel="noopener">TikTok</a><a href="https://www.youtube.com/@nmtrobotics" target="_blank" rel="noopener">YouTube</a><a href="https://www.facebook.com/profile.php?id=61586561933402" target="_blank" rel="noopener">Fanpage Facebook</a><a href="https://github.com/NguyenVu1010" target="_blank" rel="noopener">GitHub</a></div>
+    <div><h4>Liên hệ</h4><a href="https://m.me/61586561933402" target="_blank" rel="noopener">Nhắn fanpage NMT</a>
+      
+      </div>
+  </div>
+  <div class="legal">© 2026 NMT · Nova Machine Technology. Thương hiệu cá nhân của Vũ Đức Nguyện, chưa phải pháp nhân.</div>
 </div></footer>
 </body>
 </html>
