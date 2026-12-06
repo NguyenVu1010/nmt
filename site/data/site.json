@@ -1,10 +1,10 @@
 {
   "_doc": "Links and series of the NMT site. Add an episode: append to its series with url/short set; status: out | soon. The newest episode with a url is shown as 'Tập mới nhất'.",
-  "contact": {"label": "Nhắn fanpage NMT", "url": "https://m.me/nmt.tech"},
+  "contact": {"label": "Nhắn fanpage NMT", "url": "https://m.me/61586561933402"},
   "links": [
-    {"id": "tiktok", "label": "TikTok", "note": "Video ngắn mỗi tuần", "handle": "@nmt.tech", "url": "https://www.tiktok.com/@nmt.tech"},
-    {"id": "youtube", "label": "YouTube", "note": "Bản đầy đủ, giảng chi tiết", "handle": "@nmt.tech", "url": "https://www.youtube.com/@nmt.tech"},
-    {"id": "facebook", "label": "Fanpage Facebook", "note": "Cộng đồng, hỏi đáp, liên hệ", "handle": "nmt.tech", "url": "https://www.facebook.com/nmt.tech"},
+    {"id": "tiktok", "label": "TikTok", "note": "Video ngắn mỗi tuần", "handle": "@nmtrobotics", "url": "https://www.tiktok.com/@nmtrobotics"},
+    {"id": "youtube", "label": "YouTube", "note": "Bản đầy đủ, giảng chi tiết", "handle": "@nmtrobotics", "url": "https://www.youtube.com/@nmtrobotics"},
+    {"id": "facebook", "label": "Fanpage Facebook", "note": "Cộng đồng, hỏi đáp, liên hệ", "handle": "NMT Robotics", "url": "https://www.facebook.com/profile.php?id=61586561933402"},
     {"id": "github", "label": "GitHub", "note": "Code thật của các dự án", "handle": "NguyenVu1010", "url": "https://github.com/NguyenVu1010"}
   ],
   "founder": {"name": "Vũ Đức Nguyện", "role": "Kỹ sư phần mềm robot, người sáng lập NMT", "url": "https://nguyenvu1010.github.io"},
