@@ -3,7 +3,7 @@
   "projects": [
     {"slug": "slam-da-cam-bien", "featured": true, "domains": ["phan-mem", "phan-cung"],
      "kind": "Định vị và lập bản đồ", "title": "SLAM LiDAR–IMU–GNSS trên factor graph",
-     "summary": "Hệ định vị và lập bản đồ đa cảm biến viết từ đầu, chạy được trên Raspberry Pi 5.",
+     "summary": "Hệ định vị và lập bản đồ đa cảm biến viết từ đầu, thiết kế để chạy trên máy nhúng Raspberry Pi 5.",
      "problem": "Robot tự hành cần biết mình đang ở đâu và môi trường quanh nó ra sao, ổn định cả ở hành lang dài, khi GNSS chập chờn và khi quay lại chỗ cũ.",
      "approach": ["Khớp scan với bản đồ bằng point-to-plane và Gauss-Newton, có phát hiện suy biến", "Tiền tích phân IMU, cổng χ² cho GNSS, odometry bánh xe", "Factor graph tối ưu tăng dần bằng iSAM2, loop closure", "Lõi C++17 không phụ thuộc ROS, adapter ROS 2; replay tất định để kiểm thử hồi quy"],
      "stats": [{"v": "2,16 mm", "l": "ATE, mô phỏng E-01"}, {"v": "8,0 ms", "l": "p95 xử lý mỗi scan (máy CI)"}, {"v": "4", "l": "cảm biến: LiDAR, IMU, GNSS, bánh xe"}, {"v": "> 20 %", "l": "ATE xấu đi là CI chặn"}],

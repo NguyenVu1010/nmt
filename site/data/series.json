@@ -5,7 +5,7 @@
       "id": "slam-a-z",
       "title": "SLAM từ A–Z",
       "level": "Chuyên sâu",
-      "summary": "Từ bài toán SLAM tổng quát, mổ xẻ một hệ graph SLAM thật chạy trên Raspberry Pi 5, rồi mở ra các phương pháp SLAM nổi tiếng.",
+      "summary": "Từ bài toán SLAM tổng quát, mổ xẻ một hệ graph SLAM thật thiết kế cho Raspberry Pi 5, rồi mở ra các phương pháp SLAM nổi tiếng.",
       "parts": [
         {
           "title": "Phần 1 · SLAM tổng quát",
