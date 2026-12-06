@@ -5,10 +5,19 @@
 The output is committed, so Cloudflare Pages serves site/ as is (no build step there).
 Links and series are data: edit site/data/site.json, not this file.
 """
+import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "site"
 SITE = "https://nmt-robotics.pages.dev"
+# Social icons in the header come from site.json, so a changed link needs only a re-run.
+SOCIAL_IDS = ("tiktok", "youtube", "facebook")
+SOCIAL_SVG = {
+    "tiktok": 'M14 3h3a4 4 0 0 0 4 4v3a7 7 0 0 1-4-1.3V15a6 6 0 1 1-6-6v3.2A2.8 2.8 0 1 0 14 15z',
+    "youtube": 'M3 7.5A3.5 3.5 0 0 1 6.5 4h11A3.5 3.5 0 0 1 21 7.5v9a3.5 3.5 0 0 1-3.5 3.5h-11A3.5 3.5 0 0 1 3 16.5zM10 8.5v7l6-3.5z',
+    "facebook": 'M12 3C7 3 3 6.6 3 11.1c0 2.5 1.2 4.7 3.2 6.2V21l3-1.7c.9.3 1.8.4 2.8.4 5 0 9-3.6 9-8.1S17 3 12 3zm1 10.6-2.3-2.4-4.4 2.4 4.9-5.2 2.3 2.4 4.4-2.4z',
+}
+SOCIAL = {l["id"]: l for l in json.loads((ROOT / "data" / "site.json").read_text(encoding="utf-8"))["links"]}
 SLAM_SRC = "Graph_Slam eval/baselines.json, kịch bản E-01 mô phỏng Gazebo"
 
 
@@ -44,9 +53,14 @@ def top(cur):
     items = [("/", "Trang chủ"), ("/du-an/", "Dự án"), ("/series/", "Series"), ("/links/", "Links")]
     cur_attr = ' aria-current="page"'
     nav = "".join(f'<a href="{h}"{cur_attr if h == cur else ""}>{t}</a>' for h, t in items)
+    social = "".join(
+        f'<a href="{SOCIAL[i]["url"]}" target="_blank" rel="noopener" aria-label="{SOCIAL[i]["label"]} {SOCIAL[i]["handle"]}" title="{SOCIAL[i]["label"]}">'
+        f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{SOCIAL_SVG[i]}"/></svg></a>'
+        for i in SOCIAL_IDS)
     return f'''<header class="top"><div class="wrap">
   <a class="brand" href="/" aria-label="NMT Robotics, trang chủ"><img src="/assets/img/mark.svg" alt=""><span class="words"><b>NMT</b><span>ROBOTICS</span></span></a>
   <nav>{nav}</nav>
+  <div class="social">{social}</div>
 </div></header>
 '''
 
